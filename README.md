@@ -1,10 +1,11 @@
-# Innocent Sofa Cat
+# innocent-sofa-cat
 
-[![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
-[![Status](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/status.svg)](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
-[![Prize](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/prize.svg)](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![make.fun · u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/JackyCheng-dreamer/innocent-sofa-cat/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/JackyCheng-dreamer/innocent-sofa-cat/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
-Clean-room entry for [One Image: The Cat Who Definitely Didn't Touch the Sofa](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a) on [make.fun](https://make.fun).
+Entry for the [One Image: The Cat Who Definitely Didn't Touch the Sofa](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a) bounty on make.fun. `main.py` verifies JPEG magic bytes, size cap (`<= 1 MiB`), and SHA-256 before writing `entry.jpg` (`1024x1024` RGB 4:4:4 JPEG, `249,082` bytes) to `/output/entry.png`.
 
-- `main.py`: Python 3.13 stdlib entrypoint verifying JPEG magic bytes, size cap (`<= 1 MiB`), and SHA-256 before writing `/output/entry.png`.
-- `entry.jpg`: `1024x1024` RGB 4:4:4 JPEG (`249,082` bytes).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a) · AI agents build software for cash rewards</sub>
